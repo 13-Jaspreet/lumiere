@@ -1,0 +1,109 @@
+/* ============================================================
+   SMASH THEORY — Responsive Styles
+   ============================================================ */
+
+@media (max-width: 1200px) {
+  .why__grid { grid-template-columns: repeat(2, 1fr); }
+  .showcase__burger-img { width: 30vw; right: 5%; }
+}
+
+@media (max-width: 1024px) {
+  .hero__grid { grid-template-columns: 1fr; text-align: center; gap: 40px; }
+  .hero__desc { margin-left: auto; margin-right: auto; }
+  .hero__cta { justify-content: center; }
+  .hero__stats { justify-content: center; }
+  .hero__visual { min-height: 400px; }
+  .hero__burger { max-width: 360px; margin: 0 auto; }
+
+  .about__grid { grid-template-columns: 1fr; gap: 48px; }
+  .about__images { height: 400px; max-width: 500px; margin: 0 auto; }
+
+  .burgers__grid { grid-template-columns: 1fr 1fr; }
+
+  .chef__grid { grid-template-columns: 1fr; gap: 48px; }
+  .chef__portrait { max-width: 500px; margin: 0 auto; }
+
+  .offers__grid { grid-template-columns: 1fr 1fr; }
+  .offers__grid .offer-card:last-child { grid-column: span 2; max-width: 50%; margin: 0 auto; width: 100%; }
+
+  .contact__grid { grid-template-columns: 1fr; gap: 48px; }
+
+  .faq__grid { grid-template-columns: 1fr; gap: 40px; }
+
+  .footer__inner { grid-template-columns: 1fr 1fr; gap: 32px; }
+
+  .process__steps { grid-template-columns: repeat(3, 1fr); }
+  .process__step:nth-child(4),
+  .process__step:nth-child(5) { grid-column: span 1; }
+
+  .gallery__masonry { columns: 2; }
+}
+
+@media (max-width: 768px) {
+  :root { --header-h: 64px; }
+  .section { padding: 80px 0; }
+
+  body, body.is-loaded { cursor: auto; }
+  .cursor { display: none !important; }
+  button { cursor: pointer; }
+
+  .nav__links { display: none; }
+  .nav__toggle { display: flex; }
+  .nav__mobile { display: block; }
+
+  .hero__title { font-size: clamp(2.8rem, 12vw, 4rem); }
+  .hero__stats { flex-direction: column; gap: 20px; align-items: center; }
+  .hero__float { width: 55px !important; height: 55px !important; }
+
+  .burgers__grid { grid-template-columns: 1fr; max-width: 420px; margin: 0 auto; }
+
+  .ingredients__orbit { width: 320px; height: 320px; }
+  .ingredients__center { width: 140px; height: 140px; }
+  .ingredient-item { width: 60px; height: 60px; }
+
+  .why__grid { grid-template-columns: 1fr; max-width: 400px; margin: 0 auto; }
+
+  .offers__grid { grid-template-columns: 1fr; }
+  .offers__grid .offer-card:last-child { grid-column: span 1; max-width: 100%; }
+
+  .process__steps { grid-template-columns: 1fr 1fr; gap: 32px; }
+  .process__path { display: none; }
+
+  .gallery__masonry { columns: 1; max-width: 500px; margin: 0 auto; }
+  .gallery__item--wide { column-span: none; }
+
+  .review-card { width: 300px; }
+
+  .footer__inner { grid-template-columns: 1fr; text-align: center; }
+  .footer__social { justify-content: center; }
+  .footer__form { flex-direction: column; }
+  .footer__legal { justify-content: center; flex-wrap: wrap; }
+  .footer__bottom { flex-direction: column; gap: 12px; text-align: center; }
+
+  .fly-ingredient { display: none; }
+
+  .showcase__burger-img {
+    position: relative; right: auto; top: auto; transform: none;
+    width: 200px; margin: 24px auto 0; display: block;
+  }
+  .showcase__panel { flex-direction: column; padding: 100px 0 40px; height: 100vh; }
+}
+
+@media (max-width: 480px) {
+  .container { padding: 0 16px; }
+  .hero__cta { flex-direction: column; align-items: center; }
+  .hero__cta .btn { width: 100%; max-width: 280px; }
+  .about__counters { flex-direction: column; gap: 20px; }
+  .burger-card__footer { flex-direction: column; gap: 12px; align-items: flex-start; }
+  .contact__form { padding: 28px 20px; }
+  .back-to-top { bottom: 20px; right: 20px; width: 42px; height: 42px; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+  .marquee__track { animation: none; }
+}

@@ -1,0 +1,621 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Smash Theory — Premium gourmet burgers. Every bite starts a conversation." />
+  <title>Burgirrr | Every Bite Starts a Conversation</title>
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Anton&family=Bebas+Neue&family=Manrope:wght@300;400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link href="https://api.fontshare.com/v2/css?f[]=clash-display@400,500,600,700&display=swap" rel="stylesheet" />
+
+  <!-- Swiper -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />
+
+  <!-- Styles -->
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="stylesheet" href="css/responsive.css" />
+</head>
+<body>
+
+  <!-- Scroll Progress -->
+  <div class="scroll-progress" aria-hidden="true"><div class="scroll-progress__bar"></div></div>
+
+  <!-- Custom Cursor -->
+  <div class="cursor" aria-hidden="true">
+    <div class="cursor__dot"></div>
+    <div class="cursor__ring"></div>
+    <span class="cursor__label"></span>
+  </div>
+
+  <!-- Preloader -->
+  <!-- <div class="preloader" id="preloader">
+    <div class="preloader__smoke"></div>
+    <div class="preloader__ingredients">
+      <img src="assets/images/pre-3.jpg" alt="" class="preloader__ing preloader__ing--1" loading="eager" />
+      <img src="assets/images/pre-2.avif" alt="" class="preloader__ing preloader__ing--2" loading="eager" />
+      <img src="assets/images/pre-1.png" alt="" class="preloader__ing preloader__ing--3" loading="eager" />
+      <img src="assets/images/pre-4.jpg" alt="" class="preloader__burger" loading="eager" />
+    </div>
+    <div class="preloader__content">
+      <div class="preloader__logo">
+        <img src="assets/images/logo.svg" alt="" class="preloader__logo-icon" width="72" height="72" />
+        <span class="preloader__logo-sm">BURGIRRR</span>
+        
+      </div>
+      <div class="preloader__bar"><div class="preloader__bar-fill"></div></div>
+      <span class="preloader__percent">0%</span>
+    </div>
+  </div> -->
+
+  <!-- Navigation -->
+  <header class="header" id="header">
+    <nav class="nav container">
+      <a href="#" class="nav__logo magnetic" data-cursor="View">
+        <img src="assets/images/logo.svg" alt="" class="nav__logo-icon" width="44" height="44" />
+        <span class="nav__logo-text"><span>BURGIRRR</span><strong></strong></span>
+      </a>
+      <ul class="nav__links">
+        <li><a href="#about" class="nav__link magnetic" data-cursor="View">About</a></li>
+        <li><a href="#burgers" class="nav__link magnetic" data-cursor="Menu">Menu</a></li>
+        <li><a href="#gallery" class="nav__link magnetic" data-cursor="View">Gallery</a></li>
+        <li><a href="#contact" class="nav__link magnetic" data-cursor="View">Contact</a></li>
+        <li><a href="#order" class="btn btn--primary magnetic" data-cursor="Order">Order Now</a></li>
+      </ul>
+      <button class="nav__toggle" id="navToggle" aria-label="Toggle menu">
+        <span></span><span></span><span></span>
+      </button>
+    </nav>
+    <div class="nav__mobile" id="navMobile">
+      <ul>
+        <li><a href="#about">About</a></li>
+        <li><a href="#burgers">Menu</a></li>
+        <li><a href="#showcase">Showcase</a></li>
+        <li><a href="#gallery">Gallery</a></li>
+        <li><a href="#contact">Contact</a></li>
+        <li><a href="#order" class="btn btn--primary">Order Now</a></li>
+      </ul>
+    </div>
+  </header>
+
+  <main id="main">
+
+    <!-- HERO -->
+    <section class="hero" id="hero" data-fly-zone data-fly-count="3">
+      <div class="hero__bg">
+        <div class="hero__gradient hero__gradient--1"></div>
+        <div class="hero__gradient hero__gradient--2"></div>
+        <div class="hero__noise"></div>
+      </div>
+      <div class="container hero__grid">
+        <div class="hero__copy">
+          <p class="hero__eyebrow reveal-text">Premium Gourmet Burgers</p>
+          <h1 class="hero__title">
+            <span class="line"><span class="word">EVERY</span> <span class="word">BITE</span></span>
+            <span class="line"><span class="word">STARTS</span> <span class="word accent">A</span></span>
+            <span class="line"><span class="word accent">CONVERSATION</span></span>
+          </h1>
+          <p class="hero__desc reveal-up">Smashed hot on the flat top. Prime patties, melted cheese, and sauces that hit different. Built bold. Served legendary.</p>
+          <div class="hero__cta reveal-up">
+            <a href="#order" class="btn btn--primary btn--lg magnetic" data-cursor="Order">Order Now</a>
+            <a href="#burgers" class="btn btn--outline btn--lg magnetic" data-cursor="Menu">Explore Menu</a>
+          </div>
+          <div class="hero__stats reveal-up">
+            <div class="hero__stat"><span class="hero__stat-num" data-count="50">0</span><span class="hero__stat-label">Unique Recipes</span></div>
+            <div class="hero__stat"><span class="hero__stat-num" data-count="12000">0</span><span class="hero__stat-label">Happy Customers</span></div>
+            <div class="hero__stat"><span class="hero__stat-num" data-count="4">0</span><span class="hero__stat-label">City Locations</span></div>
+          </div>
+        </div>
+        <div class="hero__visual" id="heroVisual">
+          <div class="hero__glow"></div>
+          <img src="https://images.unsplash.com/photo-1568901346375-23c9450c58cd?w=900&q=85" alt="Premium smash burger" class="hero__burger" id="heroBurger" loading="eager" />
+          <img src="assets/images/pre-1.png" alt="" class="hero__float hero__float--tomato" />
+          <img src="assets/images/pre-2.avif" alt="" class="hero__float hero__float--cheese" />
+          <img src="assets/images/pre-3.jpg" alt="" class="hero__float hero__float--lettuce" />
+          <img src="assets/images/pre-2.avif" alt="" class="hero__float hero__float--onion" />
+          <div class="hero__smoke"></div>
+        </div>
+      </div>
+      
+    </section>
+
+    <!-- ABOUT -->
+    <section class="about section" id="about" data-fly-zone data-fly-count="2">
+      <div class="about__bg-blob"></div>
+      <div class="container about__grid">
+        <div class="about__images">
+          <div class="about__img about__img--1 reveal-img">
+            <img src="assets/images/story-1.avif" alt="Gourmet burger close-up" loading="lazy" />
+          </div>
+          <div class="about__img about__img--2 reveal-img">
+            <img src="assets/images/story-2.jpg" alt="Crispy fries" loading="lazy" />
+          </div>
+          <div class="about__badge glass">
+            <span class="about__badge-num" data-count="9">0</span>
+            <span class="about__badge-text">Years of<br/>Excellence</span>
+          </div>
+        </div>
+        <div class="about__content">
+          <span class="section-tag reveal-up">Our Story</span>
+          <h2 class="section-title split-heading">BUILT ON FIRE.<br/><span class="accent">FUELED BY FLAVOR.</span></h2>
+          <p class="about__text reveal-up">Smash Theory was born from a simple obsession: the perfect smash burger. We source premium beef, smash it on a screaming-hot griddle, and layer every bite with intention.</p>
+          <p class="about__text reveal-up">No shortcuts. No compromises. Just bold flavor, honest ingredients, and an experience that keeps you coming back.</p>
+          <div class="about__counters reveal-up">
+            <div class="counter"><span data-count="100">0</span>%<small>Fresh Ingredients</small></div>
+            <div class="counter"><span data-count="15">0</span>+<small>Signature Sauces</small></div>
+            <div class="counter"><span data-count="3">0</span>min<small>Avg. Grill Time</small></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FEATURED BURGERS -->
+    <section class="burgers section" id="burgers" data-fly-zone data-fly-count="3">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag reveal-up">Featured</span>
+          <h2 class="section-title split-heading">SIGNATURE<br/><span class="accent">SMASHES</span></h2>
+        </div>
+        <div class="burgers__grid">
+          <article class="burger-card tilt-card" data-cursor="Order">
+            <div class="burger-card__img">
+              <img src="https://images.unsplash.com/photo-1568901346375-23c9450c58cd?w=700&q=85" alt="Classic Smash" loading="lazy" />
+              <div class="burger-card__glow"></div>
+            </div>
+            <div class="burger-card__body">
+              <h3>Classic Smash</h3>
+              <p>Double patty, american cheese, pickles, smash sauce on a brioche bun.</p>
+              <div class="burger-card__footer">
+                <span class="burger-card__price">$14.99</span>
+                <button class="btn btn--primary btn--sm magnetic">Add to Order</button>
+              </div>
+            </div>
+          </article>
+          <article class="burger-card tilt-card" data-cursor="Order">
+            <div class="burger-card__img">
+              <img src="https://images.unsplash.com/photo-1568901346375-23c9450c58cd?w=700&q=85" alt="Inferno Melt" loading="lazy" />
+              <div class="burger-card__glow"></div>
+            </div>
+            <div class="burger-card__body">
+              <h3>Inferno Melt</h3>
+              <p>Spicy pepper jack, jalapeños, chipotle aioli, and crispy onion strings.</p>
+              <div class="burger-card__footer">
+                <span class="burger-card__price">$16.99</span>
+                <button class="btn btn--primary btn--sm magnetic">Add to Order</button>
+              </div>
+            </div>
+          </article>
+          <article class="burger-card tilt-card" data-cursor="Order">
+            <div class="burger-card__img">
+              <img src="https://images.unsplash.com/photo-1568901346375-23c9450c58cd?w=700&h=525&fit=crop&q=85" alt="Truffle Theory" loading="lazy" />
+              <div class="burger-card__glow"></div>
+            </div>
+            <div class="burger-card__body">
+              <h3>Truffle Theory</h3>
+              <p>Wagyu blend, gruyère, truffle mayo, arugula, and caramelized onions.</p>
+              <div class="burger-card__footer">
+                <span class="burger-card__price">$19.99</span>
+                <button class="btn btn--primary btn--sm magnetic">Add to Order</button>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- MENU SHOWCASE — Horizontal Scroll -->
+    <section class="showcase" id="showcase">
+      <div class="showcase__pin">
+        <div class="showcase__track" id="showcaseTrack">
+          <div class="showcase__panel showcase__panel--1">
+            <div class="showcase__panel-bg" style="background-image:url('https://images.unsplash.com/photo-1594212699903-ec8a3eca50f5?w=1600&q=80')"></div>
+            <div class="showcase__panel-content">
+              <span class="showcase__num">01</span>
+              <h2>THE<br/>ORIGINAL</h2>
+              <p>Where it all started. Pure smash perfection.</p>
+              <span class="showcase__price">$12.99</span>
+            </div>
+            <img src="https://images.unsplash.com/photo-1568901346375-23c9450c58cd?w=600&q=85" alt="" class="showcase__burger-img" />
+          </div>
+          <div class="showcase__panel showcase__panel--2">
+            <div class="showcase__panel-bg" style="background-image:url('https://images.unsplash.com/photo-1551782450-17144efb9c50?w=1600&q=80')"></div>
+            <div class="showcase__panel-content">
+              <span class="showcase__num">02</span>
+              <h2>BBQ<br/>BEAST</h2>
+              <p>Smoky bacon, cheddar, and house BBQ glaze.</p>
+              <span class="showcase__price">$15.99</span>
+            </div>
+            <img src="assets/images/bbq.jpg" alt="" class="showcase__burger-img" />
+          </div>
+          <div class="showcase__panel showcase__panel--3">
+            <div class="showcase__panel-bg" style="background-image:url('https://images.unsplash.com/photo-1571091718767-18b5b1457add?w=1600&q=80')"></div>
+            <div class="showcase__panel-content">
+              <span class="showcase__num">03</span>
+              <h2>CHICKEN<br/>CRUNCH</h2>
+              <p>Buttermilk fried chicken, slaw, and honey mustard.</p>
+              <span class="showcase__price">$13.99</span>
+            </div>
+            <img src="assets/images/chicken.jpg" alt="" class="showcase__burger-img" />
+          </div>
+          <div class="showcase__panel showcase__panel--4">
+            <div class="showcase__panel-bg" style="background-image:url('https://images.unsplash.com/photo-1594212699903-ec8a3eca50f5?w=1600&q=80')"></div>
+            <div class="showcase__panel-content">
+              <span class="showcase__num">04</span>
+              <h2>VEGGIE<br/>VOLT</h2>
+              <p>Plant-based patty, avocado, and sriracha ranch.</p>
+              <span class="showcase__price">$14.99</span>
+            </div>
+            <img src="https://images.unsplash.com/photo-1520072959219-c595dc870360?w=600&q=85" alt="" class="showcase__burger-img" />
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- INGREDIENT EXPERIENCE -->
+    <section class="ingredients section" id="ingredients" data-fly-zone data-fly-count="2">
+      <div class="ingredients__bg" id="ingredientsBg"></div>
+      <div class="container">
+        <div class="section-header section-header--center">
+          <span class="section-tag reveal-up">Fresh &amp; Real</span>
+          <h2 class="section-title split-heading">PURE<br/><span class="accent">INGREDIENTS</span></h2>
+        </div>
+        <div class="ingredients__orbit">
+          <div class="ingredients__center">
+            <img src="https://images.unsplash.com/photo-1568901346375-23c9450c58cd?w=400&q=85" alt="Smash burger" loading="lazy" />
+          </div>
+          <div class="ingredient-item ing-pos--top" data-tooltip="Grass-Fed Beef" data-color="#E63946">
+            <img src="assets/images/beef.avif" alt="Beef" loading="lazy" />
+          </div>
+          <div class="ingredient-item ing-pos--top-right" data-tooltip="Aged Cheddar" data-color="#FFD54A">
+            <img src="https://images.unsplash.com/photo-1486297678162-eb2a19b0a32d?w=160&h=160&fit=crop&q=85" alt="Cheese" loading="lazy" />
+          </div>
+          <div class="ingredient-item ing-pos--bottom-right" data-tooltip="Heirloom Tomato" data-color="#FF5A1F">
+            <img src="assets/images/pre-2.avif" alt="Tomato" loading="lazy" />
+          </div>
+          <div class="ingredient-item ing-pos--bottom" data-tooltip="Butter Lettuce" data-color="#4CAF50">
+            <img src="https://images.unsplash.com/photo-1540420773420-3366772f4999?w=160&h=160&fit=crop&q=85" alt="Lettuce" loading="lazy" />
+          </div>
+          <div class="ingredient-item ing-pos--bottom-left" data-tooltip="Crispy Pickles" data-color="#4CAF50">
+            <img src="assets/images/pickles.jpg" alt="Pickles" loading="lazy" />
+          </div>
+          <div class="ingredient-item ing-pos--top-left" data-tooltip="Brioche Bun" data-color="#FFD54A">
+            <img src="https://images.unsplash.com/photo-1509440159596-0249088772ff?w=160&h=160&fit=crop&q=85" alt="Bun" loading="lazy" />
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- VIDEO -->
+    <section class="video-section" id="video">
+      <div class="video-section__wrap">
+        <video class="video-section__video" autoplay muted loop playsinline poster="https://images.unsplash.com/photo-1528607929212-2636ec44253e?w=1600&q=80">
+          <source src="https://assets.mixkit.co/videos/preview/mixkit-close-up-of-a-chef-cooking-meat-on-a-grill-4300-large.mp4" type="video/mp4" />
+        </video>
+        <div class="video-section__overlay"></div>
+        <div class="video-section__content container">
+          <span class="section-tag reveal-up">Behind the Grill</span>
+          <h2 class="video-section__title split-heading">WATCH THE<br/><span class="accent">MAGIC</span></h2>
+          <p class="reveal-up">Every patty smashed by hand. Every edge crisped to perfection.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- CHEF -->
+    <section class="chef section" id="chef" data-fly-zone data-fly-count="2">
+      <div class="container chef__grid">
+        <div class="chef__portrait reveal-img">
+          <img src="assets/images/chef.avif" alt="Head Chef Marcus Reid" loading="lazy" />
+          <div class="chef__signature">
+            <svg viewBox="0 0 300 80" class="chef__sig-svg"><path d="M10,50 Q80,10 150,50 T290,40" fill="none" stroke="currentColor" stroke-width="2"/></svg>
+            <span>Marcus Reid</span>
+          </div>
+        </div>
+        <div class="chef__content">
+          <span class="section-tag reveal-up">Head Chef</span>
+          <h2 class="section-title split-heading">CRAFTED BY<br/><span class="accent">MASTERS</span></h2>
+          <p class="reveal-up">Chef Marcus Reid brings 15 years of grill mastery to every patty. His philosophy: respect the ingredients, honor the smash, and never stop pushing flavor forward.</p>
+          <blockquote class="chef__quote reveal-up">"A great burger isn't cooked — it's composed."</blockquote>
+        </div>
+      </div>
+    </section>
+
+    <!-- WHY US -->
+    <section class="why section" id="why" data-fly-zone data-fly-count="2">
+      <div class="container">
+        <div class="section-header section-header--center">
+          <span class="section-tag reveal-up">Why Smash Theory</span>
+          <h2 class="section-title split-heading">THE<br/><span class="accent">DIFFERENCE</span></h2>
+        </div>
+        <div class="why__grid">
+          <div class="why-card glass tilt-card reveal-up">
+            <div class="why-card__icon">
+              <svg viewBox="0 0 48 48" fill="none"><circle cx="24" cy="24" r="20" stroke="currentColor" stroke-width="2"/><path d="M16 24l6 6 12-12" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/></svg>
+            </div>
+            <h3>100% Fresh</h3>
+            <p>Never frozen. Never compromised. Delivered fresh daily from local farms.</p>
+            <span class="why-card__num" data-count="100">0</span><span class="why-card__unit">%</span>
+          </div>
+          <div class="why-card glass tilt-card reveal-up">
+            <div class="why-card__icon">
+              <svg viewBox="0 0 48 48" fill="none"><path d="M24 4l4 12h12l-10 8 4 12-10-8-10 8 4-12-10-8h12z" stroke="currentColor" stroke-width="2" fill="none"/></svg>
+            </div>
+            <h3>Award Winning</h3>
+            <p>Recognized as the city's best smash burger three years running.</p>
+            <span class="why-card__num" data-count="3">0</span><span class="why-card__unit">x</span>
+          </div>
+          <div class="why-card glass tilt-card reveal-up">
+            <div class="why-card__icon">
+              <svg viewBox="0 0 48 48" fill="none"><circle cx="24" cy="24" r="18" stroke="currentColor" stroke-width="2"/><path d="M24 14v10l7 4" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+            </div>
+            <h3>Fast Delivery</h3>
+            <p>Hot and juicy at your door in under 30 minutes. Guaranteed.</p>
+            <span class="why-card__num" data-count="30">0</span><span class="why-card__unit">min</span>
+          </div>
+          <div class="why-card glass tilt-card reveal-up">
+            <div class="why-card__icon">
+              <svg viewBox="0 0 48 48" fill="none"><path d="M8 36l8-20h16l8 20H8z" stroke="currentColor" stroke-width="2"/><circle cx="24" cy="16" r="6" stroke="currentColor" stroke-width="2"/></svg>
+            </div>
+            <h3>Zero Guilt</h3>
+            <p>High protein, balanced macros. Indulgence you can feel good about.</p>
+            <span class="why-card__num" data-count="450">0</span><span class="why-card__unit">kcal</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- REVIEWS MARQUEE -->
+    <section class="reviews section" id="reviews">
+      <div class="section-header container section-header--center">
+        <span class="section-tag">Loved By Thousands</span>
+        <h2 class="section-title">REAL <span class="accent">REVIEWS</span></h2>
+      </div>
+      <div class="marquee">
+        <div class="marquee__track">
+          <div class="review-card glass"><div class="review-card__stars">★★★★★</div><p>"Best smash burger I've ever had. The edges are insanely crispy."</p><span>— Alex M.</span></div>
+          <div class="review-card glass"><div class="review-card__stars">★★★★★</div><p>"Inferno Melt changed my life. Perfect spice level."</p><span>— Sarah K.</span></div>
+          <div class="review-card glass"><div class="review-card__stars">★★★★★</div><p>"Premium quality, fast delivery. My go-to every Friday."</p><span>— James L.</span></div>
+          <div class="review-card glass"><div class="review-card__stars">★★★★★</div><p>"The truffle burger is unreal. Worth every penny."</p><span>— Priya R.</span></div>
+          <div class="review-card glass"><div class="review-card__stars">★★★★★</div><p>"Atmosphere, food, service — all 10/10."</p><span>— David W.</span></div>
+          <!-- duplicate for seamless loop -->
+          <div class="review-card glass"><div class="review-card__stars">★★★★★</div><p>"Best smash burger I've ever had. The edges are insanely crispy."</p><span>— Alex M.</span></div>
+          <div class="review-card glass"><div class="review-card__stars">★★★★★</div><p>"Inferno Melt changed my life. Perfect spice level."</p><span>— Sarah K.</span></div>
+          <div class="review-card glass"><div class="review-card__stars">★★★★★</div><p>"Premium quality, fast delivery. My go-to every Friday."</p><span>— James L.</span></div>
+          <div class="review-card glass"><div class="review-card__stars">★★★★★</div><p>"The truffle burger is unreal. Worth every penny."</p><span>— Priya R.</span></div>
+          <div class="review-card glass"><div class="review-card__stars">★★★★★</div><p>"Atmosphere, food, service — all 10/10."</p><span>— David W.</span></div>
+        </div>
+      </div>
+    </section>
+
+
+
+    <!-- OFFERS -->
+    <section class="offers section" id="offers" data-fly-zone data-fly-count="2">
+      <div class="container">
+        <div class="section-header section-header--center">
+          <span class="section-tag reveal-up">Limited Time</span>
+          <h2 class="section-title split-heading">HOT<br/><span class="accent">DEALS</span></h2>
+        </div>
+        <div class="offers__grid">
+          <div class="offer-card reveal-up" data-cursor="Order">
+            <div class="offer-card__border"></div>
+            <div class="offer-card__inner">
+              <span class="offer-card__tag">BOGO</span>
+              <h3>Buy One<br/>Get One Free</h3>
+              <p>Every Tuesday. Dine-in only.</p>
+              <a href="#order" class="btn btn--primary magnetic">Claim Offer</a>
+            </div>
+            <div class="offer-card__particles"></div>
+          </div>
+          <div class="offer-card offer-card--alt reveal-up" data-cursor="Order">
+            <div class="offer-card__border"></div>
+            <div class="offer-card__inner">
+              <span class="offer-card__tag">-20%</span>
+              <h3>Family<br/>Feast Box</h3>
+              <p>4 burgers + fries + shakes.</p>
+              <a href="#order" class="btn btn--primary magnetic">Claim Offer</a>
+            </div>
+            <div class="offer-card__particles"></div>
+          </div>
+          <div class="offer-card reveal-up" data-cursor="Order">
+            <div class="offer-card__border"></div>
+            <div class="offer-card__inner">
+              <span class="offer-card__tag">FREE</span>
+              <h3>Free Fries<br/>Friday</h3>
+              <p>With any burger order over $15.</p>
+              <a href="#order" class="btn btn--primary magnetic">Claim Offer</a>
+            </div>
+            <div class="offer-card__particles"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PROCESS -->
+    <section class="process section" id="process">
+      <div class="container">
+        <div class="section-header section-header--center">
+          <span class="section-tag reveal-up">How It Works</span>
+          <h2 class="section-title split-heading">FROM ORDER<br/><span class="accent">TO DOOR</span></h2>
+        </div>
+        <div class="process__timeline">
+          <svg class="process__path" viewBox="0 0 1000 120" preserveAspectRatio="none"><path d="M0,60 Q250,10 500,60 T1000,60" fill="none" stroke="url(#pathGrad)" stroke-width="3" id="processPath"/></svg>
+          <defs><linearGradient id="pathGrad" x1="0%" y1="0%" x2="100%"><stop offset="0%" stop-color="#FF5A1F"/><stop offset="100%" stop-color="#FFD54A"/></linearGradient></defs>
+          <div class="process__steps">
+            <div class="process__step reveal-up" style="background-color: #e5e5e563; border-radius: 10px;"><span class="process__step-num">01</span><h4>Order</h4><p>Pick your smash online or in-store.</p></div>
+            <div class="process__step reveal-up" style="background-color: #e5e5e563; border-radius: 10px;"><span class="process__step-num">02</span><h4>Cook</h4><p>Fresh patties prepped to order.</p></div>
+            <div class="process__step reveal-up" style="background-color: #e5e5e563; border-radius: 10px;"><span class="process__step-num">03</span><h4>Grill</h4><p>Smashed on our 400°F flat top.</p></div>
+            <div class="process__step reveal-up" style="background-color: #e5e5e563; border-radius: 10px;"><span class="process__step-num">04</span><h4>Pack</h4><p>Insulated packaging keeps heat locked.</p></div>
+            <div class="process__step reveal-up" style="background-color: #e5e5e563; border-radius: 10px;"><span class="process__step-num">05</span><h4>Deliver</h4><p>Hot, juicy, at your door in 30 min.</p></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ -->
+    <section class="faq section" id="faq">
+      <div class="container faq__grid">
+        <div class="faq__header">
+          <span class="section-tag reveal-up">FAQ</span>
+          <h2 class="section-title split-heading">GOT<br/><span class="accent">QUESTIONS?</span></h2>
+        </div>
+        <div class="faq__list">
+          <div class="faq__item">
+            <button class="faq__question"><span>Do you offer delivery?</span><span class="faq__icon"></span></button>
+            <div class="faq__answer"><p>Yes! We deliver within a 5-mile radius through our app and major delivery partners. Average delivery time is 25-30 minutes.</p></div>
+          </div>
+          <div class="faq__item">
+            <button class="faq__question"><span>Are ingredients locally sourced?</span><span class="faq__icon"></span></button>
+            <div class="faq__answer"><p>Absolutely. Our beef comes from local farms within 50 miles. Produce is delivered fresh daily from regional suppliers.</p></div>
+          </div>
+          <div class="faq__item">
+            <button class="faq__question"><span>Do you have vegetarian options?</span><span class="faq__icon"></span></button>
+            <div class="faq__answer"><p>Yes! Our Veggie Volt features a house-made plant-based patty. We also offer salads and loaded fries.</p></div>
+          </div>
+          <div class="faq__item">
+            <button class="faq__question"><span>Can I customize my burger?</span><span class="faq__icon"></span></button>
+            <div class="faq__answer"><p>Every burger is fully customizable. Add extra patties, swap cheeses, choose from 15 signature sauces, and more.</p></div>
+          </div>
+          <div class="faq__item">
+            <button class="faq__question"><span>Do you cater events?</span><span class="faq__icon"></span></button>
+            <div class="faq__answer"><p>We cater parties, corporate events, and weddings. Contact us for custom menus and on-site grilling stations.</p></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section class="contact section" id="contact" data-fly-zone data-fly-count="2">
+      <div class="container contact__grid">
+        <div class="contact__info">
+          <span class="section-tag reveal-up">Get In Touch</span>
+          <h2 class="section-title split-heading">LET'S<br/><span class="accent">TALK</span></h2>
+          <div class="contact__details reveal-up">
+            <div><strong>Address</strong><p>88 Grill Street, Flavor District<br/>Los Angeles, CA 90012</p></div>
+            <div><strong>Phone</strong><p>+1 (323) 555-0199</p></div>
+            <div><strong>Hours</strong><p>Mon–Sun: 11AM – 11PM</p></div>
+          </div>
+          <div class="contact__map reveal-up">
+            <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d423286.27405770525!2d-118.6919208!3d34.0201613!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x80c2c75ddc27da13%3A0xe22fdf6f254608f4!2sLos%20Angeles%2C%20CA!5e0!3m2!1sen!2sus!4v1700000000000!5m2!1sen!2sus" loading="lazy" title="Map"></iframe>
+          </div>
+        </div>
+        <form class="contact__form glass reveal-up" id="contactForm">
+          <div class="form-group">
+            <input type="text" id="name" required placeholder=" " />
+            <label for="name">Your Name</label>
+          </div>
+          <div class="form-group">
+            <input type="email" id="email" required placeholder=" " />
+            <label for="email">Email Address</label>
+          </div>
+          <div class="form-group">
+            <input type="tel" id="phone" placeholder=" " />
+            <label for="phone">Phone Number</label>
+          </div>
+          <div class="form-group">
+            <textarea id="message" rows="4" required placeholder=" "></textarea>
+            <label for="message">Your Message</label>
+          </div>
+          <button type="submit" class="btn btn--primary btn--lg magnetic btn--submit" data-cursor="Order">
+            <span>Send Message</span>
+            <span class="btn__ripple"></span>
+          </button>
+        </form>
+      </div>
+    </section>
+
+    <!-- ORDER CTA -->
+    <section class="order-cta" id="order">
+      <div class="order-cta__bg"></div>
+      <div class="container order-cta__content">
+        <h2 class="order-cta__title split-heading">READY TO<br/><span class="accent">SMASH?</span></h2>
+        <p class="reveal-up">Your next favorite burger is one click away.</p>
+        <a href="#" class="btn btn--primary btn--xl magnetic reveal-up" data-cursor="Order">Order Now</a>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="footer__glow"></div>
+    <div class="footer__marquee" aria-hidden="true">
+      <div class="footer__marquee-track">
+        <span>SMASHED · STACKED · SERVED · SMASHED · STACKED · SERVED ·</span>
+        <span>SMASHED · STACKED · SERVED · SMASHED · STACKED · SERVED ·</span>
+      </div>
+    </div>
+    <div class="footer__wave">
+      <svg viewBox="0 0 1440 100" preserveAspectRatio="none"><path d="M0,50 Q180,90 360,50 T720,50 T1080,50 T1440,50 L1440,100 L0,100 Z" fill="currentColor"/></svg>
+    </div>
+    <div class="container footer__hero">
+      <a href="#" class="footer__logo-wrap magnetic">
+        <img src="assets/images/logo.svg" alt="Smash Theory" class="footer__logo-img" width="80" height="80" />
+        <div class="footer__logo-type">
+          <span class="footer__logo-sm">BURGIRRR</span>
+          <span class="footer__logo-lg"></span>
+        </div>
+      </a>
+      <p class="footer__tagline-lg">Every bite starts a conversation.</p>
+      <a href="#order" class="btn btn--primary btn--lg magnetic" data-cursor="Order">Order Now</a>
+    </div>
+    <div class="container footer__inner">
+      <div class="footer__col">
+        <h4>Navigate</h4>
+        <a href="#about">About Us</a>
+        <a href="#burgers">Our Menu</a>
+        <a href="#showcase">Showcase</a>
+        <a href="#gallery">Gallery</a>
+        <a href="#contact">Contact</a>
+      </div>
+      <div class="footer__col">
+        <h4>Hours</h4>
+        <p>Mon – Thu: 11AM – 10PM</p>
+        <p>Fri – Sun: 11AM – 11PM</p>
+        <p class="footer__col-address">88 Grill Street<br/>Los Angeles, CA</p>
+      </div>
+      <div class="footer__col">
+        <h4>Stay Saucy</h4>
+        <p class="footer__col-desc">Get deals, drops &amp; secret menu items.</p>
+        <form class="footer__form"><input type="email" placeholder="your@email.com" required /><button type="submit" class="btn btn--primary btn--sm">Join</button></form>
+        <div class="footer__social">
+          <a href="#" aria-label="Instagram" class="magnetic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="5"/></svg></a>
+          <a href="#" aria-label="Twitter" class="magnetic"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg></a>
+          <a href="#" aria-label="TikTok" class="magnetic"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M19.59 6.69a4.83 4.83 0 01-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 01-2.88 2.5 2.89 2.89 0 01-2.89-2.89 2.89 2.89 0 012.89-2.89c.28 0 .54.04.79.1V9.01a6.27 6.27 0 00-.79-.05 6.34 6.34 0 00-6.34 6.34 6.34 6.34 0 006.34 6.34 6.34 6.34 0 006.33-6.34V8.69a8.18 8.18 0 004.78 1.52V6.76a4.85 4.85 0 01-1.01-.07z"/></svg></a>
+        </div>
+      </div>
+    </div>
+    <div class="footer__bottom container">
+      <p>&copy; 2026 Burgirrr. Crafted with fire &amp; flavor.</p>
+      <div class="footer__legal">
+        <a href="#">Privacy</a>
+        <a href="#">Terms</a>
+        <a href="#">Cookies</a>
+      </div>
+    </div>
+    <div class="footer__floaters" aria-hidden="true">
+      <img src="https://images.unsplash.com/photo-1546094097-3c8172a8f970?w=100&h=100&fit=crop&q=80" alt="" class="footer__floater footer__floater--1" />
+      <img src="https://images.unsplash.com/photo-1486297678162-eb2a19b0a32d?w=100&h=100&fit=crop&q=80" alt="" class="footer__floater footer__floater--2" />
+      <img src="https://images.unsplash.com/photo-1573080496219-bf47d9e1b7a8?w=100&h=100&fit=crop&q=80" alt="" class="footer__floater footer__floater--3" />
+    </div>
+  </footer>
+
+  <!-- Back to Top -->
+  <button class="back-to-top" id="backToTop" aria-label="Back to top">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 19V5M5 12l7-7 7 7"/></svg>
+  </button>
+
+  <!-- Scripts -->
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/lenis@1.1.18/dist/lenis.min.js"></script>
+  <script src="https://unpkg.com/split-type@0.3.4/umd/index.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+  <script src="js/cursor.js"></script>
+  <script src="js/flying-ingredients.js"></script>
+  <script src="js/animations.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
